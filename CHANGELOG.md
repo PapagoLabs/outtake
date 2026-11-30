@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/valyala/fasthttp to v1.81.0 by @renovate[bot] in [#877](https://github.com/PapagoLabs/outtake/pull/877)
 - Update module github.com/aws/aws-sdk-go-v2/service/s3 to v1.117.0 by @renovate[bot] in [#874](https://github.com/PapagoLabs/outtake/pull/874)
 - Update golang.org/x/tools digest to 9aeae95 by @renovate[bot] in [#872](https://github.com/PapagoLabs/outtake/pull/872)
 - Update golang.org/x/tools digest to 03dfcdf by @renovate[bot] in [#870](https://github.com/PapagoLabs/outtake/pull/870)
