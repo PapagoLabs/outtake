@@ -104,7 +104,7 @@ require (
 	golang.org/x/telemetry v0.0.0-20261201230855-18e914746031 // indirect
 	golang.org/x/term v0.48.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
-	golang.org/x/tools v0.53.1-0.20261130225650-ddc11b0ffe2a // indirect
+	golang.org/x/tools v0.53.1-0.20261202032142-fce5f9860cab // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	modernc.org/libc v1.82.14 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
