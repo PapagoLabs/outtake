@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update golang.org/x/exp digest to 7693177 by @renovate[bot] in [#887](https://github.com/PapagoLabs/outtake/pull/887)
 - Update module github.com/gofiber/schema to v1.11.1 by @renovate[bot] in [#882](https://github.com/PapagoLabs/outtake/pull/882)
 - Update golang.org/x/tools digest to ddc11b0 by @renovate[bot] in [#879](https://github.com/PapagoLabs/outtake/pull/879)
 - Update module github.com/gofiber/utils/v2 to v2.6.6 by @renovate[bot] in [#880](https://github.com/PapagoLabs/outtake/pull/880)
