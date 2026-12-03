@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update golang.org/x/tools digest to 81fb305 by @renovate[bot] in [#899](https://github.com/PapagoLabs/outtake/pull/899)
 - Update github.com/google/pprof digest to 4b15199 by @renovate[bot] in [#901](https://github.com/PapagoLabs/outtake/pull/901)
 - Update golang.org/x/telemetry digest to a64a06f by @renovate[bot] in [#898](https://github.com/PapagoLabs/outtake/pull/898)
 - Update module github.com/aws/smithy-go to v1.28.13 by @renovate[bot] in [#885](https://github.com/PapagoLabs/outtake/pull/885)
