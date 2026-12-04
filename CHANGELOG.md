@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update aws-sdk-go-v2 monorepo by @renovate[bot] in [#886](https://github.com/PapagoLabs/outtake/pull/886)
 - Update module github.com/ncruces/go-strftime to v1.2.0 by @renovate[bot] in [#883](https://github.com/PapagoLabs/outtake/pull/883)
 - Update alpine docker tag to v3.25.0 by @renovate[bot] in [#911](https://github.com/PapagoLabs/outtake/pull/911)
 - Update golang.org/x/tools digest to 152e83c by @renovate[bot] in [#907](https://github.com/PapagoLabs/outtake/pull/907)
