@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update alpine docker tag to v3.25.0 by @renovate[bot] in [#911](https://github.com/PapagoLabs/outtake/pull/911)
 - Update golang.org/x/tools digest to 152e83c by @renovate[bot] in [#907](https://github.com/PapagoLabs/outtake/pull/907)
 - Update module github.com/jedib0t/go-pretty/v6 to v6.9.4 by @renovate[bot] in [#892](https://github.com/PapagoLabs/outtake/pull/892)
 - Update module github.com/huandu/xstrings to v1.6.7 by @renovate[bot] in [#897](https://github.com/PapagoLabs/outtake/pull/897)
