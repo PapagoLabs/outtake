@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/spf13/afero to v1.16.1 by @renovate[bot] in [#903](https://github.com/PapagoLabs/outtake/pull/903)
 - Update golang.org/x/exp digest to 32bfc67 by @renovate[bot] in [#916](https://github.com/PapagoLabs/outtake/pull/916)
 - Update module github.com/onsi/ginkgo/v2 to v2.35.0 by @renovate[bot] in [#894](https://github.com/PapagoLabs/outtake/pull/894)
 - Update golang.org/x/tools digest to 31a69d9 by @renovate[bot] in [#914](https://github.com/PapagoLabs/outtake/pull/914)
