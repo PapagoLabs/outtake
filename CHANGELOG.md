@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/onsi/ginkgo/v2 to v2.35.0 by @renovate[bot] in [#894](https://github.com/PapagoLabs/outtake/pull/894)
 - Update golang.org/x/tools digest to 31a69d9 by @renovate[bot] in [#914](https://github.com/PapagoLabs/outtake/pull/914)
 - Update aws-sdk-go-v2 monorepo by @renovate[bot] in [#886](https://github.com/PapagoLabs/outtake/pull/886)
 - Update module github.com/ncruces/go-strftime to v1.2.0 by @renovate[bot] in [#883](https://github.com/PapagoLabs/outtake/pull/883)
