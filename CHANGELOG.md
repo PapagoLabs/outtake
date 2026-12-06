@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module modernc.org/libc to v1.83.0 by @renovate[bot] in [#913](https://github.com/PapagoLabs/outtake/pull/913)
 - Update module golang.org/x/crypto to v0.60.0 by @renovate[bot] in [#919](https://github.com/PapagoLabs/outtake/pull/919)
 - Update golang.org/x/tools digest to 6342a7e by @renovate[bot] in [#922](https://github.com/PapagoLabs/outtake/pull/922)
 - Update module github.com/spf13/afero to v1.16.1 by @renovate[bot] in [#903](https://github.com/PapagoLabs/outtake/pull/903)
