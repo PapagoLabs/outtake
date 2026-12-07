@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update golang.org/x/exp digest to 7640f1e by @renovate[bot] in [#929](https://github.com/PapagoLabs/outtake/pull/929)
 - Update step-security/harden-runner action to v2.24.0 by @renovate[bot] in [#905](https://github.com/PapagoLabs/outtake/pull/905)
 - Update module modernc.org/sqlite to v1.64.0 by @renovate[bot] in [#895](https://github.com/PapagoLabs/outtake/pull/895)
 - Update module modernc.org/libc to v1.83.0 by @renovate[bot] in [#913](https://github.com/PapagoLabs/outtake/pull/913)
