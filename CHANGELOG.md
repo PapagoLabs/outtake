@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update golang.org/x/tools digest to 7ff1400 by @renovate[bot] in [#937](https://github.com/PapagoLabs/outtake/pull/937)
 - Update github.com/google/pprof digest to 5fc685c by @renovate[bot] in [#933](https://github.com/PapagoLabs/outtake/pull/933)
 - Update golang.org/x/tools digest to ff760d9 by @renovate[bot] in [#930](https://github.com/PapagoLabs/outtake/pull/930)
 - Update golang.org/x/exp digest to 7640f1e by @renovate[bot] in [#929](https://github.com/PapagoLabs/outtake/pull/929)
