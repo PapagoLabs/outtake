@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update golang.org/x/tools digest to d481a7d by @renovate[bot] in [#941](https://github.com/PapagoLabs/outtake/pull/941)
 - Update module github.com/jedib0t/go-pretty/v6 to v6.9.5 by @renovate[bot] in [#932](https://github.com/PapagoLabs/outtake/pull/932)
 - Update module github.com/coder/websocket to v1.8.16 by @renovate[bot] in [#935](https://github.com/PapagoLabs/outtake/pull/935)
 - Update golang.org/x/tools digest to 7ff1400 by @renovate[bot] in [#937](https://github.com/PapagoLabs/outtake/pull/937)
