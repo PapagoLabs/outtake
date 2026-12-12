@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module modernc.org/memory to v1.13.2 by @renovate[bot] in [#987](https://github.com/PapagoLabs/outtake/pull/987)
+- Update module modernc.org/libc to v1.83.1 by @renovate[bot] in [#986](https://github.com/PapagoLabs/outtake/pull/986)
 - Update module github.com/valyala/fasthttp to v1.82.0 by @renovate[bot] in [#940](https://github.com/PapagoLabs/outtake/pull/940)
 - Update module github.com/onsi/ginkgo/v2 to v2.36.0 by @renovate[bot] in [#952](https://github.com/PapagoLabs/outtake/pull/952)
 - Update module github.com/ncruces/go-strftime to v1.2.1 by @renovate[bot] in [#976](https://github.com/PapagoLabs/outtake/pull/976)
