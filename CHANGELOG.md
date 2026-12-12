@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/jedib0t/go-pretty/v6 to v6.9.6 by @renovate[bot] in [#975](https://github.com/PapagoLabs/outtake/pull/975)
+- Update golang.org/x/telemetry digest to 24ec0bb by @renovate[bot] in [#972](https://github.com/PapagoLabs/outtake/pull/972)
 - Update github/codeql-action action to v4.39.6 by @renovate[bot] in [#958](https://github.com/PapagoLabs/outtake/pull/958)
 - Update go module directive to v1.27.5 by @renovate[bot] in [#951](https://github.com/PapagoLabs/outtake/pull/951)
 - Update module github.com/mattn/go-runewidth to v0.0.33 by @renovate[bot] in [#949](https://github.com/PapagoLabs/outtake/pull/949)
