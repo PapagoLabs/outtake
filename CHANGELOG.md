@@ -107,6 +107,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update golang.org/x/exp digest to 7a49493 by @renovate[bot] in [#795](https://github.com/PapagoLabs/outtake/pull/795)
 - Update github.com/google/pprof digest to 084b33a by @renovate[bot] in [#794](https://github.com/PapagoLabs/outtake/pull/794)
 
+### Fixed
+
+- Rebuild the stylesheet for the storage page table by @nicholas-fedor in [#982](https://github.com/PapagoLabs/outtake/pull/982)
+
 ## [0.4.2] - 2026-11-17
 
 ### Chores
