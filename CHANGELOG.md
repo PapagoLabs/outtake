@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/huandu/xstrings to v1.6.8 by @renovate[bot] in [#948](https://github.com/PapagoLabs/outtake/pull/948)
+- Update module github.com/gofiber/schema to v1.11.2 by @renovate[bot] in [#945](https://github.com/PapagoLabs/outtake/pull/945)
 - Update go module directive to v1.27.5 by @renovate[bot] in [#942](https://github.com/PapagoLabs/outtake/pull/942)
 - Lock file maintenance by @renovate[bot] in [#875](https://github.com/PapagoLabs/outtake/pull/875)
 - Update golang.org/x/exp digest to 2c960c7 by @renovate[bot] in [#970](https://github.com/PapagoLabs/outtake/pull/970)
