@@ -56,7 +56,7 @@ require (
 	github.com/gofiber/schema v1.11.1 // indirect
 	github.com/gofiber/utils/v2 v2.6.6 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261211003111-86669d442c0a // indirect
+	github.com/google/pprof v0.0.0-20261211224611-a146631e369a // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/huandu/xstrings v1.6.7 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
