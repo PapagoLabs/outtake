@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/valyala/fasthttp to v1.82.0 by @renovate[bot] in [#940](https://github.com/PapagoLabs/outtake/pull/940)
 - Update module github.com/onsi/ginkgo/v2 to v2.36.0 by @renovate[bot] in [#952](https://github.com/PapagoLabs/outtake/pull/952)
 - Update module github.com/ncruces/go-strftime to v1.2.1 by @renovate[bot] in [#976](https://github.com/PapagoLabs/outtake/pull/976)
 - Update module github.com/jedib0t/go-pretty/v6 to v6.9.6 by @renovate[bot] in [#975](https://github.com/PapagoLabs/outtake/pull/975)
