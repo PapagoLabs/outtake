@@ -5,7 +5,7 @@
 # Builds the binary from source and bundles the same static ffmpeg/ffprobe as
 # the production image.
 
-ARG BASE_IMAGE=golang:1.27.5-alpine@sha256:373193bcdbf03ded14f4fce730caddd5fd877bebf719d7829c50a75589e45c8d
+ARG BASE_IMAGE=golang:1.27.5-alpine@sha256:116c17d8c68fa18fe4d06e6701246279c4640780f2b45d91282fa33b3bc8e3b1
 ARG FFMPEG_IMAGE=mwader/static-ffmpeg:9.0.2@sha256:7d9bdaaf887f7e6ce6151f67325c344074b5ff1fb75316011c3376503e449a7b
 
 FROM ${FFMPEG_IMAGE} AS ffmpeg
