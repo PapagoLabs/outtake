@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/ncruces/go-strftime to v1.2.1 by @renovate[bot] in [#976](https://github.com/PapagoLabs/outtake/pull/976)
 - Update module github.com/jedib0t/go-pretty/v6 to v6.9.6 by @renovate[bot] in [#975](https://github.com/PapagoLabs/outtake/pull/975)
 - Update golang.org/x/telemetry digest to 24ec0bb by @renovate[bot] in [#972](https://github.com/PapagoLabs/outtake/pull/972)
 - Update github/codeql-action action to v4.39.6 by @renovate[bot] in [#958](https://github.com/PapagoLabs/outtake/pull/958)
