@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/mattn/go-runewidth to v0.0.33 by @renovate[bot] in [#949](https://github.com/PapagoLabs/outtake/pull/949)
 - Update module github.com/huandu/xstrings to v1.6.8 by @renovate[bot] in [#948](https://github.com/PapagoLabs/outtake/pull/948)
 - Update module github.com/gofiber/schema to v1.11.2 by @renovate[bot] in [#945](https://github.com/PapagoLabs/outtake/pull/945)
 - Update go module directive to v1.27.5 by @renovate[bot] in [#942](https://github.com/PapagoLabs/outtake/pull/942)
