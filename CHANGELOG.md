@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/onsi/gomega to v1.45.0 by @renovate[bot] in [#992](https://github.com/PapagoLabs/outtake/pull/992)
 - Update github.com/google/pprof digest to ca7c90a by @renovate[bot] in [#993](https://github.com/PapagoLabs/outtake/pull/993)
 - Update module github.com/onsi/ginkgo/v2 to v2.37.0 by @renovate[bot] in [#991](https://github.com/PapagoLabs/outtake/pull/991)
 - Update module github.com/aws/smithy-go to v1.30.0 by @renovate[bot] in [#990](https://github.com/PapagoLabs/outtake/pull/990)
