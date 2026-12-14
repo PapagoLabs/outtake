@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/onsi/ginkgo/v2 to v2.37.0 by @renovate[bot] in [#991](https://github.com/PapagoLabs/outtake/pull/991)
 - Update module github.com/aws/smithy-go to v1.30.0 by @renovate[bot] in [#990](https://github.com/PapagoLabs/outtake/pull/990)
 - Update module github.com/huandu/xstrings to v1.6.10 by @renovate[bot] in [#996](https://github.com/PapagoLabs/outtake/pull/996)
 - Update module github.com/valyala/fasthttp to v1.83.0 by @renovate[bot] in [#994](https://github.com/PapagoLabs/outtake/pull/994)
