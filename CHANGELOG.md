@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/aws/smithy-go to v1.30.0 by @renovate[bot] in [#990](https://github.com/PapagoLabs/outtake/pull/990)
 - Update module github.com/huandu/xstrings to v1.6.10 by @renovate[bot] in [#996](https://github.com/PapagoLabs/outtake/pull/996)
 - Update module github.com/valyala/fasthttp to v1.83.0 by @renovate[bot] in [#994](https://github.com/PapagoLabs/outtake/pull/994)
 - Update module github.com/klauspost/compress to v1.21.0 by @renovate[bot] in [#997](https://github.com/PapagoLabs/outtake/pull/997)
