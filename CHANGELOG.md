@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update golang.org/x/telemetry digest to 2dbfcac by @renovate[bot] in [#1007](https://github.com/PapagoLabs/outtake/pull/1007)
 - Update module github.com/gofiber/fiber/v3 to v3.8.0 by @renovate[bot] in [#1005](https://github.com/PapagoLabs/outtake/pull/1005)
 - Update module github.com/onsi/gomega to v1.45.0 by @renovate[bot] in [#992](https://github.com/PapagoLabs/outtake/pull/992)
 - Update github.com/google/pprof digest to ca7c90a by @renovate[bot] in [#993](https://github.com/PapagoLabs/outtake/pull/993)
