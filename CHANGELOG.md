@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update github/codeql-action action to v4.39.7 by @renovate[bot] in [#1010](https://github.com/PapagoLabs/outtake/pull/1010)
 - Update golang.org/x/exp digest to c46b427 by @renovate[bot] in [#1008](https://github.com/PapagoLabs/outtake/pull/1008)
 - Update golang.org/x/telemetry digest to 2dbfcac by @renovate[bot] in [#1007](https://github.com/PapagoLabs/outtake/pull/1007)
 - Update module github.com/gofiber/fiber/v3 to v3.8.0 by @renovate[bot] in [#1005](https://github.com/PapagoLabs/outtake/pull/1005)
