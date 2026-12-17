@@ -10,6 +10,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/gofiber/schema to v1.11.3 by @renovate[bot] in [#1021](https://github.com/PapagoLabs/outtake/pull/1021)
+- Update module github.com/onsi/gomega to v1.46.0 by @renovate[bot] in [#1016](https://github.com/PapagoLabs/outtake/pull/1016)
+- Update module github.com/huandu/xstrings to v1.6.12 by @renovate[bot] in [#1012](https://github.com/PapagoLabs/outtake/pull/1012)
 - Update alpine docker tag to v3.25.1 by @renovate[bot] in [#1019](https://github.com/PapagoLabs/outtake/pull/1019)
 - Update golang.org/x/exp digest to b7a3c82 by @renovate[bot] in [#1020](https://github.com/PapagoLabs/outtake/pull/1020)
 - Update golang:1.27.5-alpine docker digest to 5f45016 by @renovate[bot] in [#1017](https://github.com/PapagoLabs/outtake/pull/1017)
