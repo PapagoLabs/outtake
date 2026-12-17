@@ -101,7 +101,7 @@ require (
 	golang.org/x/exp v0.0.0-20261216152054-b7a3c825e62f // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
-	golang.org/x/telemetry v0.0.0-20261215134728-49050232f262 // indirect
+	golang.org/x/telemetry v0.0.0-20261217152927-47859753eba0 // indirect
 	golang.org/x/term v0.49.0 // indirect
 	golang.org/x/text v0.45.0 // indirect
 	golang.org/x/tools v0.54.0 // indirect
