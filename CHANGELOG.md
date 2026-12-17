@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update golang:1.27.5-alpine docker digest to 8a75a68 by @renovate[bot] in [#1034](https://github.com/PapagoLabs/outtake/pull/1034)
+- Update golang.org/x/telemetry digest to 4785975 by @renovate[bot] in [#1030](https://github.com/PapagoLabs/outtake/pull/1030)
 - Update module golang.org/x/crypto to v0.62.0 by @renovate[bot] in [#1032](https://github.com/PapagoLabs/outtake/pull/1032)
 - Update module github.com/stretchr/objx to v0.9.0 by @renovate[bot] in [#1029](https://github.com/PapagoLabs/outtake/pull/1029)
 - Update aws-sdk-go-v2 monorepo by @renovate[bot] in [#1025](https://github.com/PapagoLabs/outtake/pull/1025)
