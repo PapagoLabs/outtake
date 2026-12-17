@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update golang:1.27.5-alpine docker digest to 5f45016 by @renovate[bot] in [#1017](https://github.com/PapagoLabs/outtake/pull/1017)
 - Update nicholas-fedor/govulncheck-action action to v1.1.3 by @renovate[bot] in [#1013](https://github.com/PapagoLabs/outtake/pull/1013)
 - Update golang.org/x/telemetry digest to 4905023 by @renovate[bot] in [#1014](https://github.com/PapagoLabs/outtake/pull/1014)
 - Update github/codeql-action action to v4.39.7 by @renovate[bot] in [#1010](https://github.com/PapagoLabs/outtake/pull/1010)
