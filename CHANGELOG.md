@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module golang.org/x/crypto to v0.62.0 by @renovate[bot] in [#1032](https://github.com/PapagoLabs/outtake/pull/1032)
+- Update module github.com/stretchr/objx to v0.9.0 by @renovate[bot] in [#1029](https://github.com/PapagoLabs/outtake/pull/1029)
 - Update aws-sdk-go-v2 monorepo by @renovate[bot] in [#1025](https://github.com/PapagoLabs/outtake/pull/1025)
 - Update peter-evans/create-pull-request action to v8.1.4 by @renovate[bot] in [#1024](https://github.com/PapagoLabs/outtake/pull/1024)
 - Update module github.com/gofiber/schema to v1.11.3 by @renovate[bot] in [#1021](https://github.com/PapagoLabs/outtake/pull/1021)
