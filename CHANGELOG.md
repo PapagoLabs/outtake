@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update alpine docker tag to v3.25.1 by @renovate[bot] in [#1019](https://github.com/PapagoLabs/outtake/pull/1019)
 - Update golang.org/x/exp digest to b7a3c82 by @renovate[bot] in [#1020](https://github.com/PapagoLabs/outtake/pull/1020)
 - Update golang:1.27.5-alpine docker digest to 5f45016 by @renovate[bot] in [#1017](https://github.com/PapagoLabs/outtake/pull/1017)
 - Update nicholas-fedor/govulncheck-action action to v1.1.3 by @renovate[bot] in [#1013](https://github.com/PapagoLabs/outtake/pull/1013)
