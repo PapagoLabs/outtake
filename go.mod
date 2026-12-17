@@ -9,7 +9,7 @@ require (
 	github.com/aws/aws-sdk-go-v2 v1.51.0
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.1
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.1
-	github.com/aws/smithy-go v1.31.0
+	github.com/aws/smithy-go v1.31.2
 	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/onsi/ginkgo/v2 v2.37.0
