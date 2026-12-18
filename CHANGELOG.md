@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update aws-sdk-go-v2 monorepo by @renovate[bot] in [#1038](https://github.com/PapagoLabs/outtake/pull/1038)
 - Update golang.org/x/exp digest to e646087 by @renovate[bot] in [#1040](https://github.com/PapagoLabs/outtake/pull/1040)
 - Update module github.com/onsi/ginkgo/v2 to v2.38.0 by @renovate[bot] in [#1028](https://github.com/PapagoLabs/outtake/pull/1028)
 - Update module github.com/aws/smithy-go to v1.31.2 by @renovate[bot] in [#1026](https://github.com/PapagoLabs/outtake/pull/1026)
