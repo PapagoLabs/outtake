@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update golang.org/x/exp digest to d2ce13e by @renovate[bot] in [#1043](https://github.com/PapagoLabs/outtake/pull/1043)
 - Update golang.org/x/telemetry digest to 530bf53 by @renovate[bot] in [#1044](https://github.com/PapagoLabs/outtake/pull/1044)
 - Update aws-sdk-go-v2 monorepo by @renovate[bot] in [#1038](https://github.com/PapagoLabs/outtake/pull/1038)
 - Update golang.org/x/exp digest to e646087 by @renovate[bot] in [#1040](https://github.com/PapagoLabs/outtake/pull/1040)
