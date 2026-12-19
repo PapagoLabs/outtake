@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module modernc.org/libc to v1.83.3 by @renovate[bot] in [#1049](https://github.com/PapagoLabs/outtake/pull/1049)
 - Update module github.com/ncruces/go-strftime to v1.2.2 by @renovate[bot] in [#1046](https://github.com/PapagoLabs/outtake/pull/1046)
 - Update module github.com/coder/websocket to v1.8.17 by @renovate[bot] in [#1045](https://github.com/PapagoLabs/outtake/pull/1045)
 - Update golang.org/x/exp digest to d2ce13e by @renovate[bot] in [#1043](https://github.com/PapagoLabs/outtake/pull/1043)
