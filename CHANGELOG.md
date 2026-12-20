@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/onsi/gomega to v1.47.1 by @renovate[bot] in [#1053](https://github.com/PapagoLabs/outtake/pull/1053)
 - Update golangci/golangci-lint-action action to v10 by @renovate[bot] in [#1055](https://github.com/PapagoLabs/outtake/pull/1055)
 - Update module github.com/onsi/ginkgo/v2 to v2.39.1 by @renovate[bot] in [#1052](https://github.com/PapagoLabs/outtake/pull/1052)
 - Update step-security/harden-runner action to v2.24.1 by @renovate[bot] in [#1050](https://github.com/PapagoLabs/outtake/pull/1050)
