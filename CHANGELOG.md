@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update golangci/golangci-lint-action action to v10 by @renovate[bot] in [#1055](https://github.com/PapagoLabs/outtake/pull/1055)
+- Update module github.com/onsi/ginkgo/v2 to v2.39.1 by @renovate[bot] in [#1052](https://github.com/PapagoLabs/outtake/pull/1052)
 - Update step-security/harden-runner action to v2.24.1 by @renovate[bot] in [#1050](https://github.com/PapagoLabs/outtake/pull/1050)
 - Update module modernc.org/libc to v1.83.3 by @renovate[bot] in [#1049](https://github.com/PapagoLabs/outtake/pull/1049)
 - Update module github.com/ncruces/go-strftime to v1.2.2 by @renovate[bot] in [#1046](https://github.com/PapagoLabs/outtake/pull/1046)
