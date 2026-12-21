@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/valyala/fasthttp to v1.84.0 by @renovate[bot] in [#1063](https://github.com/PapagoLabs/outtake/pull/1063)
 - Update module github.com/spf13/cast to v1.11.0 by @renovate[bot] in [#1062](https://github.com/PapagoLabs/outtake/pull/1062)
 - Update module github.com/go-viper/mapstructure/v2 to v2.6.0 by @renovate[bot] in [#1060](https://github.com/PapagoLabs/outtake/pull/1060)
 - Update module github.com/onsi/gomega to v1.47.1 by @renovate[bot] in [#1053](https://github.com/PapagoLabs/outtake/pull/1053)
