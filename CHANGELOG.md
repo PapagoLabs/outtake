@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update golang.org/x/exp digest to b60be12 by @renovate[bot] in [#1065](https://github.com/PapagoLabs/outtake/pull/1065)
 - Update module github.com/valyala/fasthttp to v1.84.0 by @renovate[bot] in [#1063](https://github.com/PapagoLabs/outtake/pull/1063)
 - Update module github.com/spf13/cast to v1.11.0 by @renovate[bot] in [#1062](https://github.com/PapagoLabs/outtake/pull/1062)
 - Update module github.com/go-viper/mapstructure/v2 to v2.6.0 by @renovate[bot] in [#1060](https://github.com/PapagoLabs/outtake/pull/1060)
