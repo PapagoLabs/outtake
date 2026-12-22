@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/onsi/gomega to v1.47.3 by @renovate[bot] in [#1070](https://github.com/PapagoLabs/outtake/pull/1070)
+- Update module github.com/gofiber/utils/v2 to v2.6.7 by @renovate[bot] in [#1069](https://github.com/PapagoLabs/outtake/pull/1069)
 - Update golang.org/x/telemetry digest to fabedb1 by @renovate[bot] in [#1066](https://github.com/PapagoLabs/outtake/pull/1066)
 - Update golang.org/x/exp digest to b60be12 by @renovate[bot] in [#1065](https://github.com/PapagoLabs/outtake/pull/1065)
 - Update module github.com/valyala/fasthttp to v1.84.0 by @renovate[bot] in [#1063](https://github.com/PapagoLabs/outtake/pull/1063)
