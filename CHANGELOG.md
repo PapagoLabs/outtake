@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update aws-sdk-go-v2 monorepo by @renovate[bot] in [#1072](https://github.com/PapagoLabs/outtake/pull/1072)
 - Update module github.com/onsi/gomega to v1.47.3 by @renovate[bot] in [#1070](https://github.com/PapagoLabs/outtake/pull/1070)
 - Update module github.com/gofiber/utils/v2 to v2.6.7 by @renovate[bot] in [#1069](https://github.com/PapagoLabs/outtake/pull/1069)
 - Update golang.org/x/telemetry digest to fabedb1 by @renovate[bot] in [#1066](https://github.com/PapagoLabs/outtake/pull/1066)
