@@ -144,8 +144,8 @@ github.com/ncruces/go-strftime v1.2.2 h1:EljmgLkZ6IyiDMzRD5fhgaHsXaZyoa7ZTI06o9R
 github.com/ncruces/go-strftime v1.2.2/go.mod h1:yVaq7iwCN09vHRrKBrrflXT0M9tTMG2KmZ9Fj7xeG/g=
 github.com/onsi/ginkgo/v2 v2.39.1 h1:5prmLnifnB7rXz1RUSTypyImPuc203pM0Kg0PDZpCuc=
 github.com/onsi/ginkgo/v2 v2.39.1/go.mod h1:g2QOFkfSCmiM4V6Vid5+ncrIvGhyeiyFwAM7bCwzAJg=
-github.com/onsi/gomega v1.47.1 h1:hvTCTCs/JZqbYhrlTrl+91hRXaHVSAO+seLwUCcsJL0=
-github.com/onsi/gomega v1.47.1/go.mod h1:1AlNjg7LlWHAPZ1sb4dQZajlE80od5Z2gJzxToZVsxk=
+github.com/onsi/gomega v1.47.3 h1:hYPIObUZlPhaLLx0JQ/pabQRleDpwFv3UDeoggO3AUU=
+github.com/onsi/gomega v1.47.3/go.mod h1:1AlNjg7LlWHAPZ1sb4dQZajlE80od5Z2gJzxToZVsxk=
 github.com/pelletier/go-toml/v2 v2.4.3 h1:GTRvJQutkOSftxIFD5xw9aepkYNuPWmVJpffdDPYVpY=
 github.com/pelletier/go-toml/v2 v2.4.3/go.mod h1:2gIqNv+qfxSVS7cM2xJQKtLSTLUE9V8t9Stt+h56mCY=
 github.com/philhofer/fwd v1.2.1 h1:UtpS73q8bFgy/yH3gCq8LSNvj5gv/FowNOiWZa7uKwQ=
