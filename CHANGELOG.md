@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update securego/gosec action to v2.31.0 by @renovate[bot] in [#1080](https://github.com/PapagoLabs/outtake/pull/1080)
 - Update nicholas-fedor/actionlint-action action to v1.0.20 by @renovate[bot] in [#1079](https://github.com/PapagoLabs/outtake/pull/1079)
 
 ## [0.4.3] - 2026-12-23
