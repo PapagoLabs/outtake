@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/mattn/go-runewidth to v0.0.34 by @renovate[bot] in [#1076](https://github.com/PapagoLabs/outtake/pull/1076)
+- Update module github.com/gofiber/schema to v1.11.4 by @renovate[bot] in [#1073](https://github.com/PapagoLabs/outtake/pull/1073)
 - Update aws-sdk-go-v2 monorepo by @renovate[bot] in [#1072](https://github.com/PapagoLabs/outtake/pull/1072)
 - Update module github.com/onsi/gomega to v1.47.3 by @renovate[bot] in [#1070](https://github.com/PapagoLabs/outtake/pull/1070)
 - Update module github.com/gofiber/utils/v2 to v2.6.7 by @renovate[bot] in [#1069](https://github.com/PapagoLabs/outtake/pull/1069)
