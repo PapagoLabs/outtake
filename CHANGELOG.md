@@ -10,6 +10,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update nicholas-fedor/actionlint-action action to v1.0.20 by @renovate[bot] in [#1079](https://github.com/PapagoLabs/outtake/pull/1079)
+
+## [0.4.3] - 2026-12-23
+
+### Chores
+
 - Update module github.com/onsi/ginkgo/v2 to v2.40.1 by @renovate[bot] in [#1077](https://github.com/PapagoLabs/outtake/pull/1077)
 - Update module github.com/mattn/go-runewidth to v0.0.34 by @renovate[bot] in [#1076](https://github.com/PapagoLabs/outtake/pull/1076)
 - Update module github.com/gofiber/schema to v1.11.4 by @renovate[bot] in [#1073](https://github.com/PapagoLabs/outtake/pull/1073)
@@ -732,7 +738,8 @@ Read [Upgrading](https://outtake.papagolabs.com/setup/upgrading/) before you upd
 
 ## Compare Releases
 
-- [unreleased](https://github.com/PapagoLabs/outtake/compare/v0.4.2...HEAD)
+- [unreleased](https://github.com/PapagoLabs/outtake/compare/v0.4.3...HEAD)
+- [0.4.3](https://github.com/PapagoLabs/outtake/compare/v0.4.2...v0.4.3)
 - [0.4.2](https://github.com/PapagoLabs/outtake/compare/v0.4.1...v0.4.2)
 - [0.4.1](https://github.com/PapagoLabs/outtake/compare/v0.4.0...v0.4.1)
 - [0.4.0](https://github.com/PapagoLabs/outtake/compare/v0.3.1...v0.4.0)
