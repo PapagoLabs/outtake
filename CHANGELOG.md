@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/jedib0t/go-pretty/v6 to v6.10.0 by @renovate[bot] in [#1091](https://github.com/PapagoLabs/outtake/pull/1091)
 - Update module github.com/onsi/gomega to v1.47.4 by @renovate[bot] in [#1089](https://github.com/PapagoLabs/outtake/pull/1089)
 - Update module github.com/onsi/ginkgo/v2 to v2.40.2 by @renovate[bot] in [#1087](https://github.com/PapagoLabs/outtake/pull/1087)
 - Update module github.com/aws/smithy-go to v1.32.1 by @renovate[bot] in [#1086](https://github.com/PapagoLabs/outtake/pull/1086)
