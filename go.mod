@@ -13,7 +13,7 @@ require (
 	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/jackc/pgx/v5 v5.14.0
 	github.com/onsi/ginkgo/v2 v2.40.2
-	github.com/onsi/gomega v1.47.4
+	github.com/onsi/gomega v1.47.5
 	github.com/rs/zerolog v1.35.1
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
