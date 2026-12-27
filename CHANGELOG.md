@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update github.com/google/pprof digest to 6a9d7e0 by @renovate[bot] in [#1107](https://github.com/PapagoLabs/outtake/pull/1107)
 - Update module github.com/onsi/ginkgo/v2 to v2.40.4 by @renovate[bot] in [#1105](https://github.com/PapagoLabs/outtake/pull/1105)
 - Update module github.com/huandu/xstrings to v1.7.0 by @renovate[bot] in [#1103](https://github.com/PapagoLabs/outtake/pull/1103)
 - Update nicholas-fedor/govulncheck-action action to v1.1.4 by @renovate[bot] in [#1101](https://github.com/PapagoLabs/outtake/pull/1101)
