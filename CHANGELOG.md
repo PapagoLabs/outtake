@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module modernc.org/libc to v1.83.6 by @renovate[bot] in [#1114](https://github.com/PapagoLabs/outtake/pull/1114)
 - Update module github.com/onsi/ginkgo/v2 to v2.40.5 by @renovate[bot] in [#1111](https://github.com/PapagoLabs/outtake/pull/1111)
 - Update module github.com/jackc/pgx/v5 to v5.14.1 by @renovate[bot] in [#1108](https://github.com/PapagoLabs/outtake/pull/1108)
 - Update github.com/google/pprof digest to 6a9d7e0 by @renovate[bot] in [#1107](https://github.com/PapagoLabs/outtake/pull/1107)
