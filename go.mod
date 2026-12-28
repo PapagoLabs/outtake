@@ -12,7 +12,7 @@ require (
 	github.com/aws/smithy-go v1.32.1
 	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/jackc/pgx/v5 v5.14.1
-	github.com/onsi/ginkgo/v2 v2.40.5
+	github.com/onsi/ginkgo/v2 v2.41.0
 	github.com/onsi/gomega v1.47.6
 	github.com/rs/zerolog v1.35.1
 	github.com/spf13/cobra v1.10.2
