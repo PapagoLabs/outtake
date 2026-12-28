@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/ncruces/go-strftime to v1.3.0 by @renovate[bot] in [#1117](https://github.com/PapagoLabs/outtake/pull/1117)
+- Update module github.com/huandu/xstrings to v1.7.2 by @renovate[bot] in [#1123](https://github.com/PapagoLabs/outtake/pull/1123)
 - Update nicholas-fedor/actionlint-action action to v1.0.21 by @renovate[bot] in [#1120](https://github.com/PapagoLabs/outtake/pull/1120)
 - Update module github.com/aws/smithy-go to v1.33.0 by @renovate[bot] in [#1115](https://github.com/PapagoLabs/outtake/pull/1115)
 - Update module github.com/onsi/ginkgo/v2 to v2.41.0 by @renovate[bot] in [#1118](https://github.com/PapagoLabs/outtake/pull/1118)
