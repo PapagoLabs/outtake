@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update github.com/google/pprof digest to bc28293 by @renovate[bot] in [#1134](https://github.com/PapagoLabs/outtake/pull/1134)
 - Update module github.com/huandu/xstrings to v1.8.0 by @renovate[bot] in [#1132](https://github.com/PapagoLabs/outtake/pull/1132)
 - Update module github.com/gofiber/utils/v2 to v2.7.0 by @renovate[bot] in [#1130](https://github.com/PapagoLabs/outtake/pull/1130)
 - Update module github.com/aws/smithy-go to v1.33.1 by @renovate[bot] in [#1129](https://github.com/PapagoLabs/outtake/pull/1129)
