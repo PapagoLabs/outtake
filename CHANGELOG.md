@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/gofiber/utils/v2 to v2.7.0 by @renovate[bot] in [#1130](https://github.com/PapagoLabs/outtake/pull/1130)
+- Update module github.com/aws/smithy-go to v1.33.1 by @renovate[bot] in [#1129](https://github.com/PapagoLabs/outtake/pull/1129)
 - Update aws-sdk-go-v2 monorepo by @renovate[bot] in [#1127](https://github.com/PapagoLabs/outtake/pull/1127)
 - Update github.com/google/pprof digest to 5a52a5d by @renovate[bot] in [#1126](https://github.com/PapagoLabs/outtake/pull/1126)
 - Update module github.com/valyala/fasthttp to v1.85.0 by @renovate[bot] in [#1121](https://github.com/PapagoLabs/outtake/pull/1121)
