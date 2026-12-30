@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/onsi/ginkgo/v2 to v2.41.1 by @renovate[bot] in [#1141](https://github.com/PapagoLabs/outtake/pull/1141)
 - Update module github.com/huandu/xstrings to v1.8.1 by @renovate[bot] in [#1139](https://github.com/PapagoLabs/outtake/pull/1139)
 - Update aws-sdk-go-v2 monorepo by @renovate[bot] in [#1138](https://github.com/PapagoLabs/outtake/pull/1138)
 - Update module github.com/gofiber/schema to v1.11.5 by @renovate[bot] in [#1135](https://github.com/PapagoLabs/outtake/pull/1135)
