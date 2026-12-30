@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update zizmorcore/zizmor-action action to v0.10.0 by @renovate[bot] in [#1146](https://github.com/PapagoLabs/outtake/pull/1146)
+- Update module github.com/vektra/mockery/v3 to v3.10.0 by @renovate[bot] in [#1145](https://github.com/PapagoLabs/outtake/pull/1145)
 - Update peter-evans/create-pull-request action to v8.1.5 by @renovate[bot] in [#1142](https://github.com/PapagoLabs/outtake/pull/1142)
 - Update module github.com/onsi/ginkgo/v2 to v2.41.1 by @renovate[bot] in [#1141](https://github.com/PapagoLabs/outtake/pull/1141)
 - Update module github.com/huandu/xstrings to v1.8.1 by @renovate[bot] in [#1139](https://github.com/PapagoLabs/outtake/pull/1139)
