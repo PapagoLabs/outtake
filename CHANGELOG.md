@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update aws-sdk-go-v2 monorepo by @renovate[bot] in [#1149](https://github.com/PapagoLabs/outtake/pull/1149)
+- Update github.com/google/pprof digest to d7239a2 by @renovate[bot] in [#1148](https://github.com/PapagoLabs/outtake/pull/1148)
 - Update zizmorcore/zizmor-action action to v0.10.0 by @renovate[bot] in [#1146](https://github.com/PapagoLabs/outtake/pull/1146)
 - Update module github.com/vektra/mockery/v3 to v3.10.0 by @renovate[bot] in [#1145](https://github.com/PapagoLabs/outtake/pull/1145)
 - Update peter-evans/create-pull-request action to v8.1.5 by @renovate[bot] in [#1142](https://github.com/PapagoLabs/outtake/pull/1142)
