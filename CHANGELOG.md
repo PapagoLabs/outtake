@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/rs/zerolog to v1.36.0 by @renovate[bot] in [#1160](https://github.com/PapagoLabs/outtake/pull/1160)
 - Update copyright year to 2027 by @nicholas-fedor in [#1162](https://github.com/PapagoLabs/outtake/pull/1162)
 - Update module github.com/onsi/ginkgo/v2 to v2.41.2 by @renovate[bot] in [#1156](https://github.com/PapagoLabs/outtake/pull/1156)
 - Update peter-evans/create-pull-request action to v8.1.6 by @renovate[bot] in [#1157](https://github.com/PapagoLabs/outtake/pull/1157)
