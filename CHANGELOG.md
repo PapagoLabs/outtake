@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/onsi/gomega to v1.47.8 by @renovate[bot] in [#1112](https://github.com/PapagoLabs/outtake/pull/1112)
 - Update module github.com/aws/smithy-go to v1.34.0 by @renovate[bot] in [#1154](https://github.com/PapagoLabs/outtake/pull/1154)
 - Update module github.com/gofiber/schema to v1.11.6 by @renovate[bot] in [#1151](https://github.com/PapagoLabs/outtake/pull/1151)
 - Update aws-sdk-go-v2 monorepo by @renovate[bot] in [#1149](https://github.com/PapagoLabs/outtake/pull/1149)
