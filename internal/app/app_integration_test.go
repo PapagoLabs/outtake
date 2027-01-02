@@ -567,7 +567,7 @@ func TestIntegration_RenderOutcomeReachesTheDatabase(t *testing.T) {
 
 	settled := awaitSettled(t, application, "restored-clip")
 
-	// The render cannot succeed on a host without the binary the configuration
+	// The render cannot succeed on a host without the binaries the configuration
 	// names, so what must hold either way is that the outcome reached storage
 	// and that either outcome is described consistently.
 	switch settled.Status {
@@ -575,8 +575,9 @@ func TestIntegration_RenderOutcomeReachesTheDatabase(t *testing.T) {
 		assert.Equal(t, 100, settled.Progress)
 		assert.Empty(t, settled.Error)
 	case clip.StatusFailed:
-		assert.Equal(t, "Outtake can't run FFmpeg. Check OUTTAKE_FFMPEG_PATH.", settled.Error,
-			"a failure carries a plain reason")
+		assert.Equal(t,
+			"ffprobe couldn't read this title's file. Try again, or check OUTTAKE_FFPROBE_PATH.",
+			settled.Error, "a failure carries a plain reason")
 		assert.Contains(t, settled.ErrorDetails, "outtake-integration-absent-ffmpeg",
 			"its details name what failed")
 	default:

@@ -42,6 +42,10 @@ var (
 	// ErrNotStarted reports an ffmpeg that could not be started at all, such
 	// as a binary missing from the configured path.
 	ErrNotStarted = errors.New("ffmpeg could not be started")
+
+	// ErrProbeFailed reports a file ffprobe could not describe, whether the
+	// file is damaged or ffprobe itself could not run.
+	ErrProbeFailed = errors.New("ffprobe could not read the file")
 )
 
 // NewExecFFmpeg creates a new FFmpeg executor whose deadline scales with the

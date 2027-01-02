@@ -5,6 +5,7 @@ package ffmpeg
 
 import (
 	"context"
+	"fmt"
 	"strings"
 	"time"
 
@@ -236,20 +237,19 @@ func decideColor(transfer string, remap remapDecision) colorPlan {
 
 // resolveColor decides how an encode handles the source's color.
 //
+// A source that cannot be probed is refused. It may be HDR, and encoding it
+// without knowing would publish a file with the wrong colors.
+//
 // Parameters:
 //   - ctx: Cancellation and deadline for probe and luma sampling.
 //   - req: Encode request to update in place.
-func (execFFmpeg *ExecFFmpeg) resolveColor(ctx context.Context, req *videoEncodeRequest) {
-	req.hdrKind = ""
-	req.toneMap = false
-	req.colorTags = nil
-	req.tonePeak = 0
-	req.encoder = ""
-
+//
+// Returns:
+//   - err: Non-nil when the source cannot be probed.
+func (execFFmpeg *ExecFFmpeg) resolveColor(ctx context.Context, req *videoEncodeRequest) error {
 	info, err := execFFmpeg.Probe(ctx, req.input)
 	if err != nil {
-		// An untagged H.264 encode beats tagging a source we could not identify.
-		return
+		return fmt.Errorf("probe source: %w", err)
 	}
 
 	transfer := ""
@@ -268,12 +268,14 @@ func (execFFmpeg *ExecFFmpeg) resolveColor(ctx context.Context, req *videoEncode
 	if plan.toneMap {
 		req.tonePeak = execFFmpeg.tonePeak(ctx, req.input, plan.hdrKind, req.start, req.duration)
 	}
+
+	return nil
 }
 
 // sdrToneMap returns the chain that brings an HDR source down to Rec.709.
 //
-// It serves stills and GIFs, which cannot carry HDR. An SDR source, or one that
-// could not be probed, needs none.
+// It serves stills and GIFs, which cannot carry HDR. An SDR source needs none.
+// A source that cannot be probed is refused.
 //
 // Parameters:
 //   - ctx: Cancellation and deadline for the probe and luma sampling.
@@ -283,26 +285,27 @@ func (execFFmpeg *ExecFFmpeg) resolveColor(ctx context.Context, req *videoEncode
 //
 // Returns:
 //   - filter: The tone map chain, ending in 8-bit yuv420p, or empty.
+//   - err: Non-nil when the source cannot be probed.
 func (execFFmpeg *ExecFFmpeg) sdrToneMap(
 	ctx context.Context,
 	input string,
 	start, duration time.Duration,
-) string {
+) (string, error) {
 	info, err := execFFmpeg.Probe(ctx, input)
 	if err != nil {
-		return ""
+		return "", fmt.Errorf("probe source: %w", err)
 	}
 
 	plan := decideColor(info.ColorTransfer, toneMapSDR)
 	if !plan.toneMap {
-		return ""
+		return "", nil
 	}
 
 	return tonemap.ToneMapFilter(
 		plan.hdrKind,
 		execFFmpeg.tonePeak(ctx, input, plan.hdrKind, start, duration),
 		tonemap.TransferSRGB,
-	)
+	), nil
 }
 
 // tonePeak returns the peak an HDR tone map scales against.

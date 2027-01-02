@@ -127,6 +127,10 @@ var messageRules = []messageRule{
 		message: "Outtake can't run FFmpeg. Check OUTTAKE_FFMPEG_PATH.",
 	},
 	{
+		target:  ffmpeg.ErrProbeFailed,
+		message: "ffprobe couldn't read this title's file. Try again, or check OUTTAKE_FFPROBE_PATH.",
+	},
+	{
 		target:  preview.ErrBusy,
 		message: "Too many previews are rendering. Try again shortly.",
 		input:   true,

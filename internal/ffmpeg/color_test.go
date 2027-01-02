@@ -4,6 +4,7 @@
 package ffmpeg
 
 import (
+	"context"
 	"os"
 	"path/filepath"
 	"strings"
@@ -584,6 +585,76 @@ func TestTonePeakReadsTheSourcesHDR10Metadata(t *testing.T) {
 			)
 
 			assert.InDelta(t, test.want, peak, 0.0001)
+		})
+	}
+}
+
+// TestRendersStopWhenTheSourceCannotBeProbed covers every kind of render of a
+// source whose color is unknown.
+//
+// FFmpeg never runs, and the file an earlier render published stays.
+func TestRendersStopWhenTheSourceCannotBeProbed(t *testing.T) {
+	t.Parallel()
+
+	tests := []struct {
+		name   string
+		output string
+		render func(ctx context.Context, runner *ExecFFmpeg, fixture encodeFixture) error
+	}{
+		{
+			name:   "a clip",
+			output: "clip.mp4",
+			render: func(ctx context.Context, runner *ExecFFmpeg, fixture encodeFixture) error {
+				return runner.ExtractClip(ctx, fixture.input, fixture.output, 0, time.Second,
+					clip.DefaultPreset, 0, crop.CropRect{})
+			},
+		},
+		{
+			name:   "a preview",
+			output: "preview.mp4",
+			render: func(ctx context.Context, runner *ExecFFmpeg, fixture encodeFixture) error {
+				return runner.ExtractPreview(ctx, fixture.input, fixture.output, 0, time.Second,
+					0, crop.CropRect{}, clip.DefaultPreset)
+			},
+		},
+		{
+			name:   "a GIF",
+			output: "clip.gif",
+			render: func(ctx context.Context, runner *ExecFFmpeg, fixture encodeFixture) error {
+				return runner.ExtractGIF(ctx, fixture.input, fixture.output, 0, time.Second,
+					0, 0, crop.CropRect{})
+			},
+		},
+		{
+			name:   "a screenshot",
+			output: "still.jpg",
+			render: func(ctx context.Context, runner *ExecFFmpeg, fixture encodeFixture) error {
+				return runner.ExtractScreenshot(ctx, fixture.input, fixture.output, 0,
+					crop.CropRect{})
+			},
+		},
+	}
+
+	for _, test := range tests {
+		t.Run(test.name, func(t *testing.T) {
+			t.Parallel()
+
+			fixture := newEncodeFixture(t, test.output)
+			require.NoError(t, os.WriteFile(fixture.output, []byte("good"), 0o600))
+
+			argv := filepath.Join(t.TempDir(), "argv")
+			runner := NewExecFFmpeg(
+				ffmpegtest.Install(t, ffmpegtest.Stub{ArgvFile: argv, Output: "rendered"}),
+				ffmpegtest.Install(t, ffmpegtest.Stub{ExitCode: 1}),
+			)
+
+			require.ErrorIs(t, test.render(t.Context(), runner, fixture), ErrProbeFailed)
+			assert.NoFileExists(t, argv, "FFmpeg must not run")
+
+			kept, err := os.ReadFile(fixture.output)
+			require.NoError(t, err)
+			assert.Equal(t, "good", string(kept))
+			assert.Empty(t, stagedFiles(t, filepath.Dir(fixture.output)))
 		})
 	}
 }

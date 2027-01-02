@@ -93,7 +93,7 @@ func TestExtractJobRendersAClip(t *testing.T) {
 
 	execFFmpeg := ffmpeg.NewExecFFmpeg(
 		stubFFmpeg(t, logPath, ffmpegtest.Stub{}),
-		missingBinary(dir),
+		sdrFFprobe(t),
 	)
 
 	require.NoError(t, extractWithCrop(t, job, execFFmpeg))
@@ -124,7 +124,7 @@ func TestExtractJobRendersAClipWithADetectedCrop(t *testing.T) {
 
 	execFFmpeg := ffmpeg.NewExecFFmpeg(
 		stubFFmpeg(t, logPath, cropdetectSucceeds),
-		missingBinary(dir),
+		sdrFFprobe(t),
 	)
 
 	require.NoError(t, extractWithCrop(t, job, execFFmpeg))
@@ -157,7 +157,7 @@ func TestExtractJobReportsAClipEncodeFailure(t *testing.T) {
 
 	execFFmpeg := ffmpeg.NewExecFFmpeg(
 		stubFFmpeg(t, filepath.Join(dir, "argv.log"), ffmpegtest.Stub{ExitCode: 1}),
-		missingBinary(dir),
+		sdrFFprobe(t),
 	)
 
 	err := extractWithCrop(t, job, execFFmpeg)
@@ -179,7 +179,7 @@ func TestExtractJobRendersAGIF(t *testing.T) {
 
 	execFFmpeg := ffmpeg.NewExecFFmpeg(
 		stubFFmpeg(t, logPath, ffmpegtest.Stub{}),
-		missingBinary(dir),
+		sdrFFprobe(t),
 	)
 
 	require.NoError(t, extractWithCrop(t, job, execFFmpeg))
@@ -207,7 +207,7 @@ func TestExtractJobReportsAGIFPaletteFailure(t *testing.T) {
 
 	execFFmpeg := ffmpeg.NewExecFFmpeg(
 		stubFFmpeg(t, filepath.Join(dir, "argv.log"), ffmpegtest.Stub{ExitCode: 1}),
-		missingBinary(dir),
+		sdrFFprobe(t),
 	)
 
 	err := extractWithCrop(t, job, execFFmpeg)
@@ -228,7 +228,7 @@ func TestExtractJobRendersAScreenshot(t *testing.T) {
 
 	execFFmpeg := ffmpeg.NewExecFFmpeg(
 		stubFFmpeg(t, logPath, ffmpegtest.Stub{}),
-		missingBinary(dir),
+		sdrFFprobe(t),
 	)
 
 	require.NoError(t, extractWithCrop(t, job, execFFmpeg))
@@ -260,7 +260,7 @@ func TestProcessJobClearsTheFormatsOfAClipThatIsNoLongerAVideo(t *testing.T) {
 
 	execFFmpeg := ffmpeg.NewExecFFmpeg(
 		stubFFmpeg(t, filepath.Join(dir, "argv.log"), ffmpegtest.Stub{}),
-		missingBinary(dir),
+		sdrFFprobe(t),
 	)
 
 	stages := &recordedStages{
@@ -291,7 +291,7 @@ func TestExtractJobReportsAScreenshotFailure(t *testing.T) {
 
 	execFFmpeg := ffmpeg.NewExecFFmpeg(
 		stubFFmpeg(t, filepath.Join(dir, "argv.log"), ffmpegtest.Stub{ExitCode: 1}),
-		missingBinary(dir),
+		sdrFFprobe(t),
 	)
 
 	err := extractWithCrop(t, job, execFFmpeg)
@@ -313,7 +313,7 @@ func TestProcessJobUploadsTheRenderedOutput(t *testing.T) {
 
 	execFFmpeg := ffmpeg.NewExecFFmpeg(
 		stubFFmpeg(t, filepath.Join(dir, "argv.log"), ffmpegtest.Stub{}),
-		missingBinary(dir),
+		sdrFFprobe(t),
 	)
 
 	stages := &recordedStages{}
@@ -343,7 +343,7 @@ func TestProcessJobReportsAnUploadFailure(t *testing.T) {
 
 	execFFmpeg := ffmpeg.NewExecFFmpeg(
 		stubFFmpeg(t, filepath.Join(dir, "argv.log"), ffmpegtest.Stub{}),
-		missingBinary(dir),
+		sdrFFprobe(t),
 	)
 
 	err := processJob(t.Context(), job, execFFmpeg, nil, store, &recordedStages{}, clip.MaxDuration)
@@ -704,26 +704,25 @@ func TestProcessJobStopsWhenTheJobStopsDuringItsSDRVersion(t *testing.T) {
 	assert.ErrorContains(t, err, "sdr version")
 }
 
-// TestProcessJobKeepsTheSDRVersionWhenTheJobStopsBeforeItsProbe covers a job
+// TestProcessJobKeepsTheSDRVersionWhenTheJobStopsAfterItsUpload covers a job
 // stopped between the clip and its SDR version.
 //
-// The probe that fails because of the stop is not read as an SDR source. The
-// stored SDR version stays, and the stop reaches the queue.
+// The source is SDR, so the clip needs no SDR version and a finished job would
+// remove a stored one. A stopped job leaves it, and the stop reaches the queue.
 //
 //nolint:paralleltest // The render reads the process-global logger New rewrites.
-func TestProcessJobKeepsTheSDRVersionWhenTheJobStopsBeforeItsProbe(t *testing.T) {
+func TestProcessJobKeepsTheSDRVersionWhenTheJobStopsAfterItsUpload(t *testing.T) {
 	dir := t.TempDir()
 
-	job := testClipJob("stopped-before-probe")
+	job := testClipJob("stopped-after-upload")
 
 	job.PreserveHDR = true
 	job.InputPath = stubInputFile(t, dir, "stopped.mkv")
 	job.OutputPath = filepath.Join(dir, "clip.mp4")
 
-	// No ffprobe, so only the stop decides what the missing probe means.
 	runner := ffmpeg.NewExecFFmpeg(
 		stubFFmpeg(t, filepath.Join(dir, "argv.log"), ffmpegtest.Stub{}),
-		missingBinary(dir),
+		sdrFFprobe(t),
 	)
 
 	ctx, cancel := context.WithCancel(t.Context())
@@ -737,8 +736,14 @@ func TestProcessJobKeepsTheSDRVersionWhenTheJobStopsBeforeItsProbe(t *testing.T)
 			return nil
 		}).Once()
 
-	err := processJob(ctx, job, runner, nil, store, &recordedStages{}, clip.MaxDuration)
+	stages := &recordedStages{}
+
+	err := processJob(ctx, job, runner, nil, store, stages, clip.MaxDuration)
 	require.ErrorIs(t, err, context.Canceled)
+	store.AssertNotCalled(t, "DeleteFile", job.SDRPath())
+
+	_, _, sdrReported := stages.formats()
+	assert.False(t, sdrReported, "the stored SDR version's format is kept")
 }
 
 // TestPublishedBytesMeasuresTheClipAndItsSDRVersion covers the bytes a
