@@ -39,7 +39,7 @@ func TestCropRectTrims(t *testing.T) {
 	parsed := CropRect{Width: 3840, Height: 1608, X: 0, Y: 276}
 	assert.True(t, parsed.Trims(3840, 2160))
 	assert.False(t, CropRect{Width: 3840, Height: 2160, X: 0, Y: 0}.Trims(3840, 2160))
-	assert.True(t, parsed.Trims(0, 0))
+	assert.False(t, parsed.Trims(0, 0), "a frame of unknown size must not be cropped")
 }
 
 func TestCropdetectArgsUsesEightBitLimit(t *testing.T) {
@@ -63,6 +63,33 @@ func TestParseStreamSize(t *testing.T) {
 	small := ParseStreamSize(`Stream #0:0: Video: h264, yuv420p, 64x64`)
 	assert.Equal(t, 64, small.Width)
 	assert.Equal(t, 64, small.Height)
+}
+
+// TestParseStreamSizeSkipsTheCodecTag covers MP4 stream lines, which carry a
+// hexadecimal codec tag before the frame size.
+func TestParseStreamSizeSkipsTheCodecTag(t *testing.T) {
+	t.Parallel()
+
+	for name, log := range map[string]string{
+		"h264": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), " +
+			"yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 737 kb/s, 25 fps",
+		"hevc": "Stream #0:0[0x1](und): Video: hevc (Main 10) (hvc1 / 0x31637668), " +
+			"yuv420p10le(tv, bt2020nc/bt2020/smpte2084), 1920x1080 [SAR 1:1 DAR 16:9], 24 fps",
+	} {
+		t.Run(name, func(t *testing.T) {
+			t.Parallel()
+
+			assert.Equal(t, Size{Width: 1920, Height: 1080}, ParseStreamSize(log))
+		})
+	}
+}
+
+// TestParseStreamSizeWithoutASize covers a stream line that names no frame
+// size.
+func TestParseStreamSizeWithoutASize(t *testing.T) {
+	t.Parallel()
+
+	assert.Zero(t, ParseStreamSize("Stream #0:0: Video: h264 (avc1 / 0x31637661), none"))
 }
 
 func TestCropdetectDuration(t *testing.T) {
