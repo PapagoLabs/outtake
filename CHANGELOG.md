@@ -57,6 +57,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update securego/gosec action to v2.31.0 by @renovate[bot] in [#1080](https://github.com/PapagoLabs/outtake/pull/1080)
 - Update nicholas-fedor/actionlint-action action to v1.0.20 by @renovate[bot] in [#1079](https://github.com/PapagoLabs/outtake/pull/1079)
 
+### Fixed
+
+- Read the frame size of MP4 sources in crop detection by @nicholas-fedor in [#1165](https://github.com/PapagoLabs/outtake/pull/1165)
+
 ## [0.4.3] - 2026-12-23
 
 ### Chores
