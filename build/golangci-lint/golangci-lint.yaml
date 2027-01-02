@@ -1115,16 +1115,18 @@ linters:
           # COMPANY: MY COMPANY
           AUTHOR: Nicholas Fedor
           EMAIL: nick@nickfedor.com
-        # regexp:
-        #   # Define here regexp type values.
-        #   # For example:
-        #   AUTHOR: .*@mycompany\.com
+        regexp:
+          # Define here regexp type values.
+          # For example:
+          # AUTHOR: .*@mycompany\.com
+          # Any year from 2026 on, so a file keeps the year it was written and a new year fails no header.
+          COPYRIGHT_YEAR: ^20(2[6-9]|[3-9][0-9])
       # The template used for checking.
       # Put here copyright header template for source code files.
       # Note: {{ YEAR }} is a builtin value that returns the year relative to the current machine time.
       # Default: ""
       template: |-
-        Copyright (c) {{ YEAR }} - {{ AUTHOR }} <{{ EMAIL }}>
+        Copyright (c) {{ COPYRIGHT_YEAR }} - {{ AUTHOR }} <{{ EMAIL }}>
         SPDX-License-Identifier: AGPL-3.0-or-later
 
       # As alternative of directive 'template', you may put the path to file with the template source.
