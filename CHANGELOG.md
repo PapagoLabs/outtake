@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Switch to install-cosign-action by @nicholas-fedor in [#1169](https://github.com/PapagoLabs/outtake/pull/1169)
+
+## [0.4.4] - 2027-01-02
+
 ### Chores
 
 - Update module github.com/rs/zerolog to v1.36.0 by @renovate[bot] in [#1160](https://github.com/PapagoLabs/outtake/pull/1160)
@@ -788,7 +794,8 @@ Read [Upgrading](https://outtake.papagolabs.com/setup/upgrading/) before you upd
 
 ## Compare Releases
 
-- [unreleased](https://github.com/PapagoLabs/outtake/compare/v0.4.3...HEAD)
+- [unreleased](https://github.com/PapagoLabs/outtake/compare/v0.4.4...HEAD)
+- [0.4.4](https://github.com/PapagoLabs/outtake/compare/v0.4.3...v0.4.4)
 - [0.4.3](https://github.com/PapagoLabs/outtake/compare/v0.4.2...v0.4.3)
 - [0.4.2](https://github.com/PapagoLabs/outtake/compare/v0.4.1...v0.4.2)
 - [0.4.1](https://github.com/PapagoLabs/outtake/compare/v0.4.0...v0.4.1)
