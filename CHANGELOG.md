@@ -59,6 +59,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Stop a render when its source can't be probed by @nicholas-fedor in [#1167](https://github.com/PapagoLabs/outtake/pull/1167)
 - Read the frame size of MP4 sources in crop detection by @nicholas-fedor in [#1165](https://github.com/PapagoLabs/outtake/pull/1165)
 
 ## [0.4.3] - 2026-12-23
