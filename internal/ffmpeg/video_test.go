@@ -109,7 +109,10 @@ func TestExecFFmpeg_ExtractClip_Args(t *testing.T) {
 	t.Parallel()
 
 	fixture := newEncodeFixture(t, "output.mp4")
-	ff := NewExecFFmpeg(ffmpegtest.Install(t, ffmpegtest.Stub{Output: "rendered"}), "unused")
+	ff := NewExecFFmpeg(
+		ffmpegtest.Install(t, ffmpegtest.Stub{Output: "rendered"}),
+		probeStub(t, sdrProbe),
+	)
 
 	err := ff.ExtractClip(
 		t.Context(),
@@ -421,7 +424,7 @@ func TestCodecArgsKeepTheHEVCCRFInRange(t *testing.T) {
 
 	h264 := codecArgs("", preset)
 	assert.Equal(t, videoCodecH264, h264[indexOf(h264, "-c:v")+1],
-		"a request without a plan, such as a source that could not be probed, is H.264")
+		"a request without a plan is H.264")
 }
 
 // TestExtractPreviewEncodesKeptHDRAsHEVC covers a preview for an HDR screen of

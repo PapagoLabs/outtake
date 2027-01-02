@@ -292,6 +292,11 @@ func TestMessageForNamesEachFailure(t *testing.T) {
 			err:  ffmpeg.ErrNotStarted,
 			want: "Outtake can't run FFmpeg. Check OUTTAKE_FFMPEG_PATH.",
 		},
+		{
+			name: "a source ffprobe cannot read",
+			err:  fmt.Errorf("%w: %w", ffmpeg.ErrProbeFailed, &exec.ExitError{}),
+			want: "ffprobe couldn't read this title's file. Try again, or check OUTTAKE_FFPROBE_PATH.",
+		},
 		{name: "anything else", err: errUnnamed, want: MessageUnexpected},
 	}
 

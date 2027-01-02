@@ -18,11 +18,11 @@ import (
 //
 // Returns:
 //   - info: The probed media information.
-//   - err: Non-nil when the file cannot be probed.
+//   - err: Wraps ErrProbeFailed when the file cannot be probed.
 func (execFFmpeg *ExecFFmpeg) Probe(ctx context.Context, path string) (probe.Info, error) {
 	info, err := probe.Probe(ctx, execFFmpeg.ffprobePath, path)
 	if err != nil {
-		return probe.Info{}, fmt.Errorf("probe media: %w", err)
+		return probe.Info{}, fmt.Errorf("%w: %w", ErrProbeFailed, err)
 	}
 
 	return info, nil

@@ -27,6 +27,8 @@ type: docs
 
 **Clips fail, or files are missing.** Outtake must be able to read the file at the path Plex reports. In Docker, mount the library and set `OUTTAKE_LOCAL_MEDIA_ROOT`, and `OUTTAKE_PLEX_MEDIA_ROOT` when Plex reports a different prefix, so the path lands on the mount (see [Media paths](/setup/configuration/#media-paths)). On Kubernetes that mount is the media NFS share, or `media.nfs` or `media.existingClaim` on the example chart.
 
+**"ffprobe couldn't read this title's file."** Outtake checks a file's color before it renders, so it stops when that check fails. Try again first. If it keeps failing, play the title in Plex to check that the file isn't damaged. If every title fails, check `OUTTAKE_FFPROBE_PATH`.
+
 ## Storage
 
 **Outtake exits at start with `permission denied` on `/data`.** The data volume must be writable by uid 1000, the user the image runs as. A fresh named volume is. A bind mount needs `chown 1000:1000` on the host directory.

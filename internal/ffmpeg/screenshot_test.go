@@ -35,7 +35,10 @@ func TestExecFFmpeg_ExtractScreenshot_Args(t *testing.T) {
 	t.Parallel()
 
 	fixture := newEncodeFixture(t, "screenshot.jpg")
-	ff := NewExecFFmpeg(ffmpegtest.Install(t, ffmpegtest.Stub{Output: "frame"}), "unused")
+	ff := NewExecFFmpeg(
+		ffmpegtest.Install(t, ffmpegtest.Stub{Output: "frame"}),
+		probeStub(t, sdrProbe),
+	)
 
 	err := ff.ExtractScreenshot(
 		t.Context(),
@@ -70,7 +73,7 @@ func TestExtractScreenshotResolvesRelativePaths(t *testing.T) {
 	logPath := filepath.Join(dir, "argv")
 	runner := NewExecFFmpeg(
 		ffmpegtest.Install(t, ffmpegtest.Stub{ArgvFile: logPath, Output: "frame"}),
-		"unused",
+		probeStub(t, sdrProbe),
 	)
 
 	require.NoError(t, runner.ExtractScreenshot(

@@ -112,7 +112,10 @@ func (execFFmpeg *ExecFFmpeg) ExtractScreenshot(
 		return fmt.Errorf(encodeScreenshotErrFmt, err)
 	}
 
-	toneMap := execFFmpeg.sdrToneMap(ctx, cleanInput, timestamp, stillPeakWindow)
+	toneMap, err := execFFmpeg.sdrToneMap(ctx, cleanInput, timestamp, stillPeakWindow)
+	if err != nil {
+		return fmt.Errorf(encodeScreenshotErrFmt, err)
+	}
 
 	err = publish(ctx, cleanOutput, func(staging string) error {
 		return execFFmpeg.run(

@@ -116,7 +116,11 @@ func (execFFmpeg *ExecFFmpeg) ExtractClip(
 			audioIndex,
 			rect,
 		)
-		execFFmpeg.resolveColor(ctx, &req)
+
+		colorErr := execFFmpeg.resolveColor(ctx, &req)
+		if colorErr != nil {
+			return fmt.Errorf("resolve color: %w", colorErr)
+		}
 
 		return execFFmpeg.runWithin(
 			ctx,
@@ -273,7 +277,11 @@ func (execFFmpeg *ExecFFmpeg) ExtractPreview(
 			rect,
 			preset,
 		)
-		execFFmpeg.resolveColor(ctx, &req)
+
+		colorErr := execFFmpeg.resolveColor(ctx, &req)
+		if colorErr != nil {
+			return fmt.Errorf("resolve color: %w", colorErr)
+		}
 
 		return execFFmpeg.runWithin(
 			ctx,

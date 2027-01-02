@@ -72,6 +72,21 @@ func stubFFmpeg(t *testing.T, logPath string, stub ffmpegtest.Stub) string {
 	return ffmpegtest.Install(t, stub)
 }
 
+// sdrFFprobe returns an ffprobe fake that reports an SDR source.
+//
+// Parameters:
+//   - t: The test that needs the fake.
+//
+// Returns:
+//   - path: The fake ffprobe.
+func sdrFFprobe(t *testing.T) string {
+	t.Helper()
+
+	return ffmpegtest.Install(t, ffmpegtest.Stub{
+		Stdout: `{"streams":[{"codec_type":"video","codec_name":"h264","color_transfer":"bt709"}]}`,
+	})
+}
+
 // missingBinary returns a path that holds no executable.
 //
 // Parameters:

@@ -229,13 +229,18 @@ func (execFFmpeg *ExecFFmpeg) ExtractGIF(
 		fps = defaultFPS
 	}
 
+	toneMap, err := execFFmpeg.sdrToneMap(ctx, cleanInput, start, duration)
+	if err != nil {
+		return fmt.Errorf(encodeGIFErrFmt, err)
+	}
+
 	frames := gifFrames{
 		start:    start,
 		duration: duration,
 		width:    width,
 		fps:      fps,
 		rect:     rect,
-		toneMap:  execFFmpeg.sdrToneMap(ctx, cleanInput, start, duration),
+		toneMap:  toneMap,
 	}
 
 	err = publish(ctx, cleanOutput, func(staging string) error {

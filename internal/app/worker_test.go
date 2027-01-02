@@ -305,7 +305,7 @@ func TestStartQueueRunsARestoredRender(t *testing.T) {
 	cfg.NumWorkers = 1
 
 	jobQueue := startQueue(t.Context(), cfg, db,
-		ffmpeg.NewExecFFmpeg(stubFFmpeg(t, logPath, ffmpegtest.Stub{}), missingBinary(dir)),
+		ffmpeg.NewExecFFmpeg(stubFFmpeg(t, logPath, ffmpegtest.Stub{}), sdrFFprobe(t)),
 		store,
 		paths,
 	)

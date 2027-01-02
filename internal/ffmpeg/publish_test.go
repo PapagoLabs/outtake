@@ -37,7 +37,7 @@ func renderClip(t *testing.T, stub ffmpegtest.Stub) (string, error) {
 	fixture := newEncodeFixture(t, "clip.mp4")
 	require.NoError(t, os.WriteFile(fixture.output, []byte("good"), 0o600))
 
-	err := NewExecFFmpeg(ffmpegtest.Install(t, stub), "unused").ExtractClip(
+	err := NewExecFFmpeg(ffmpegtest.Install(t, stub), probeStub(t, sdrProbe)).ExtractClip(
 		t.Context(),
 		fixture.input,
 		fixture.output,
@@ -217,7 +217,7 @@ func TestExtractGIFPublishesAndLeavesNoPalette(t *testing.T) {
 
 	err := NewExecFFmpeg(
 		ffmpegtest.Install(t, ffmpegtest.Stub{Output: "gif"}),
-		"unused",
+		probeStub(t, sdrProbe),
 	).ExtractGIF(
 		t.Context(),
 		fixture.input, fixture.output, time.Second, 3*time.Second, 0, 0, crop.CropRect{},
