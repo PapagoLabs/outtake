@@ -5,6 +5,7 @@ package ffmpeg
 
 import (
 	"os"
+	"os/exec"
 	"path/filepath"
 	"testing"
 	"time"
@@ -62,6 +63,66 @@ func TestDetectCropCachesByFileAndWindow(t *testing.T) {
 	second, err := blindExec().DetectCrop(t.Context(), path, 10*time.Second, 30*time.Second)
 	require.NoError(t, err)
 	assert.Equal(t, first, second)
+}
+
+// TestDetectCropLeavesAnMP4WithoutBarsAlone covers an MP4 whose picture fills
+// the frame.
+func TestDetectCropLeavesAnMP4WithoutBarsAlone(t *testing.T) {
+	t.Parallel()
+
+	const log = "  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), " +
+		"yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 737 kb/s, 25 fps\n" +
+		"[Parsed_cropdetect_1 @ 0x1] crop=1920:1080:0:0\n"
+
+	path, identity := newPassSource(t)
+
+	rect, err := NewExecFFmpeg(passStub(t, log), "unused").
+		DetectCrop(t.Context(), path, 10*time.Second, 30*time.Second)
+	require.NoError(t, err)
+	assert.Zero(t, rect)
+	assert.True(
+		t,
+		cropCached(identity, 10*time.Second, crop.SampleDuration(30*time.Second)),
+		"finding no bars is a result, so it must be cached",
+	)
+}
+
+// TestDetectCropReadsRealMP4s covers crop detection on MP4 files that FFmpeg
+// wrote, with and without black bars.
+func TestDetectCropReadsRealMP4s(t *testing.T) {
+	t.Parallel()
+
+	ffmpegPath, err := exec.LookPath("ffmpeg")
+	if err != nil {
+		t.Skip("ffmpeg is not installed")
+	}
+
+	for name, test := range map[string]struct {
+		size string
+		want crop.CropRect
+	}{
+		"no bars":     {size: "640x360", want: crop.CropRect{}},
+		"letterboxed": {size: "640x260", want: crop.CropRect{Width: 640, Height: 260, X: 0, Y: 50}},
+	} {
+		t.Run(name, func(t *testing.T) {
+			t.Parallel()
+
+			source := filepath.Join(t.TempDir(), "source.mp4")
+			output, err := exec.CommandContext(
+				t.Context(), ffmpegPath, "-v", "error",
+				"-f", "lavfi", "-i", "testsrc2=size="+test.size+":rate=24:duration=1",
+				"-vf", "pad=640:360:0:(oh-ih)/2",
+				"-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p",
+				source,
+			).CombinedOutput()
+			require.NoError(t, err, string(output))
+
+			rect, err := NewExecFFmpeg(ffmpegPath, "unused").
+				DetectCrop(t.Context(), source, 0, time.Second)
+			require.NoError(t, err)
+			assert.Equal(t, test.want, rect)
+		})
+	}
 }
 
 func TestDetectCropKeyTracksSeekAndWindow(t *testing.T) {

@@ -58,8 +58,10 @@ var (
 		`crop=(?P<width>\d+):(?P<height>\d+):(?P<x>\d+):(?P<y>\d+)`,
 	)
 
-	// streamSizePattern matches the decoded video WxH in ffmpeg logs.
-	streamSizePattern = regexp.MustCompile(`Video:.*?(\d+)x(\d+)`)
+	// streamSizePattern matches the decoded video WxH in ffmpeg logs. The size
+	// is its own comma-separated field, unlike the codec tag an MP4 stream
+	// carries before it, such as "avc1 / 0x31637661".
+	streamSizePattern = regexp.MustCompile(`Video:.*?, (\d+)x(\d+)`)
 )
 
 // Filter returns the ffmpeg crop filter argument.
@@ -71,6 +73,8 @@ func (rect CropRect) Filter() string {
 }
 
 // Trims reports whether crop removes bars from a source frame.
+//
+// A frame of unknown size reports false, so it is left uncropped.
 //
 // Parameters:
 //   - srcWidth: Source frame width in pixels.
@@ -84,7 +88,7 @@ func (rect CropRect) Trims(srcWidth, srcHeight int) bool {
 	}
 
 	if srcWidth <= 0 || srcHeight <= 0 {
-		return true
+		return false
 	}
 
 	removed := (srcWidth - rect.Width) + (srcHeight - rect.Height)
